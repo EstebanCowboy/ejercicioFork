@@ -1,3 +1,3 @@
 # Archivo de práctica de conflicto
 
-Estado del proyecto: versión base.
+Estado del proyecto: cambio hecho desde la rama feature.
